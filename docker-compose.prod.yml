@@ -1,0 +1,15 @@
+services:
+  api:
+    labels:
+      traefik.http.routers.cloudforge-api.rule: Host(`${CLOUDFORGE_API_DOMAIN:?set CLOUDFORGE_API_DOMAIN}`)
+      traefik.http.routers.cloudforge-api.entrypoints: websecure
+      traefik.http.routers.cloudforge-api.tls: "true"
+      traefik.http.routers.cloudforge-api.tls.certresolver: letsencrypt
+
+  web:
+    labels:
+      traefik.http.routers.cloudforge-web.rule: Host(`${CLOUDFORGE_DOMAIN:?set CLOUDFORGE_DOMAIN}`)
+      traefik.http.routers.cloudforge-web.entrypoints: websecure
+      traefik.http.routers.cloudforge-web.tls: "true"
+      traefik.http.routers.cloudforge-web.tls.certresolver: letsencrypt
+

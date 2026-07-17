@@ -1,0 +1,28 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+
+# Logs and platform files
+*.log
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+
+# Backend outputs
+backend/bin/
+backend/api
+backend/cloudforge-api
+
+# Frontend outputs
+frontend/.next/
+frontend/node_modules/
+
+# Test and release outputs
+coverage/
+dist/
+*.zip
+*.sha256
